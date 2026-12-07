@@ -2,15 +2,18 @@ Ex. No. - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 DATE: 07/12/2026
 
 AIM:
+
 To prototype the given part model design in 3D Printer.
 
 REQUIREMENTS:
+
 ● 3D Printer machine.
 ● CURA 4.0 Software.
 ● Autodesk Fusion 360 Software.
 ● System - Windows 7 or higher, 1 GB RAM.
 
 PROCEDURE:
+
 Step 1:- Check all Electrical connections.
 
 Step 2:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option as shown in below figure.
@@ -40,6 +43,7 @@ Step 7.:- After generating the gcode format then follow the these instruction as
 6. Close the doors of the 3d printer.
 7. Open the file from the USB storage and select the Print option.
 
+
 Output:
  <img width="1590" height="922" alt="WhatsApp Image 2026-12-07 at 11 10 18 PM" src="https://github.com/user-attachments/assets/d4b9f52b-c26f-4007-80dc-1ed0ffd79112" />
 
@@ -47,4 +51,5 @@ Name: Sanjai.K
 Register Number: 26011808
 
 RESULT:
+
 Thus a prototype of the given part model is developed using 3D Printer.
